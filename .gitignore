@@ -1,0 +1,13 @@
+dataset/
+
+__pycache__/
+*.pyc
+
+.vscode/
+
+*.pkl
+*.joblib
+
+.env
+kaggle.json
+.kaggle/
